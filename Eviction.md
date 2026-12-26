@@ -94,12 +94,6 @@ Sunny is a SOC analyst at E-corp, a manufacturer of rare earth metals for govern
 
 ---
 
-### Q11:
-
-*Pending — answer and screenshot to be added upon completion.*
-
----
-
 ## Summary
 
 The Eviction challenge simulated a threat hunting engagement in which a SOC analyst leverages the MITRE ATT&CK framework to identify, validate, and neutralize APT28 activity within a target organization. By mapping adversary behavior across the ATT&CK matrix — from initial access through execution, persistence, defense evasion, discovery, lateral movement, collection, and exfiltration — the analyst can systematically detect and disrupt each phase of the intrusion.
